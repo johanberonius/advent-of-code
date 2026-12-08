@@ -1,0 +1,14 @@
+62_000_000: ql: 43_267_324, l: 16, r: 44, l+r: 60, s: [r r o v b r g g g v b y r b r r]
+43_800_000: ql: 168_603_940, l: 16, min: , s: [r r o v b r g g g o g r o v r g]
+1_320_000: ql: 4_567_570, l: 15, r: 16, s: [r r o b r y g r g v y y r v r]
+
+Match [r r o v b r g o g g y y b v r o] length: 16
+Match [r r o v b r g o g y y y y v r o] length: 16
+Match [r r o v b r g o g b y y b v r o] length: 16
+       r r o v b r g o g r y y b v r o
+
+
+ 01234567890123456
+ rrorgggygbrb  rrorgggygbrb
+^rro...g.g.....r.......g...yy.v.o...vb.g...y..v.or....r.o........r..v.r
+ rrovbrgogryybvrorrovbrgogryybvrorrovbrgogryybvrorrovbrgogryybvrorrovbrgogryybvrorrovbrgogryybvro
